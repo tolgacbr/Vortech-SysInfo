@@ -1,0 +1,27 @@
+Vortech SysInfo
+===============
+
+Mac’inizin donanımını, ağ bağlantılarını, disklerini ve yüklü uygulama
+sürümlerini tek pencerede inceleyin. Envanteri JSON veya CSV olarak
+kaydedin. Hassas alanlar varsayılan olarak rapordan çıkarılır.
+
+Ücretsiz indirme
+----------------
+https://github.com/tolgacbr/Vortech-SysInfo/releases/latest/download/Vortech-SysInfo.dmg
+
+macOS 14 ve üzeri • Apple Silicon ve Intel
+
+DMG dosyasını açın, Vortech SysInfo’yu Uygulamalar klasörüne sürükleyin
+ve oradan başlatın. Bu sürüm Apple Developer ID ile imzalanmamıştır ve
+Apple noter onayı yoktur. macOS ilk açılışı engelleyebilir.
+
+Güncellemeler ve gizlilik
+-------------------------
+Uygulama açılışta ve açık kaldığı sürece günlük olarak GitHub Releases
+üzerinden yeni sürümleri denetler. İmzalı güncellemeleri otomatik indirme
+ve kurma seçeneklerini Güncellemeler penceresinde değiştirebilirsiniz.
+
+Envanter cihazınızda kalır. Güncelleme sırasında GitHub’a normal ağ isteği
+yapılır. Donanım raporunuz ve yüklü uygulama listeniz gönderilmez.
+
+Bu depo ücretsiz macOS uygulamasının dağıtımı içindir.
